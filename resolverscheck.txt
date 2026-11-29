@@ -269,6 +269,7 @@ pass: dnscry.pt-doh-ebenecity02-ipv4
 pass: dnscry.pt-doh-ebenecity02-ipv6
 pass: dnscry.pt-doh-eygelshoven-ipv4
 pass: dnscry.pt-doh-eygelshoven-ipv6
+pass: dnscry.pt-doh-flint-ipv4
 pass: dnscry.pt-doh-flint-ipv6
 pass: dnscry.pt-doh-frankfurt-ipv4
 pass: dnscry.pt-doh-frankfurt-ipv6
@@ -296,7 +297,7 @@ pass: dnscry.pt-doh-hongkong-ipv4
 pass: dnscry.pt-doh-hongkong-ipv6
 pass: dnscry.pt-doh-hongkong02-ipv4
 pass: dnscry.pt-doh-hongkong02-ipv6
-pass: dnscry.pt-doh-hongkong03-ipv4 (1 retry)
+pass: dnscry.pt-doh-hongkong03-ipv4
 pass: dnscry.pt-doh-hongkong03-ipv6
 pass: dnscry.pt-doh-houston-ipv4
 pass: dnscry.pt-doh-houston-ipv6
@@ -391,9 +392,7 @@ pass: dnscry.pt-doh-saltlakecity-ipv4
 pass: dnscry.pt-doh-saltlakecity-ipv6
 pass: dnscry.pt-doh-sandefjord-ipv4
 pass: dnscry.pt-doh-sandefjord-ipv6
-pass: dnscry.pt-doh-sanjose-ipv4
 pass: dnscry.pt-doh-sanjose-ipv6
-pass: dnscry.pt-doh-santaclara-ipv4
 pass: dnscry.pt-doh-santaclara-ipv6
 pass: dnscry.pt-doh-saopaulo-ipv4
 pass: dnscry.pt-doh-saopaulo-ipv6
@@ -407,7 +406,7 @@ pass: dnscry.pt-doh-singapore02-ipv4
 pass: dnscry.pt-doh-singapore02-ipv6
 pass: dnscry.pt-doh-sofia-ipv4
 pass: dnscry.pt-doh-sofia-ipv6
-pass: dnscry.pt-doh-spokane-ipv4 (1 retry)
+pass: dnscry.pt-doh-spokane-ipv4
 pass: dnscry.pt-doh-spokane-ipv6
 pass: dnscry.pt-doh-stockholm-ipv4
 pass: dnscry.pt-doh-stockholm-ipv6
@@ -421,7 +420,6 @@ pass: dnscry.pt-doh-tallinn-ipv6
 pass: dnscry.pt-doh-tampa-ipv4
 pass: dnscry.pt-doh-tampa-ipv6
 pass: dnscry.pt-doh-taos-ipv6
-pass: dnscry.pt-doh-tbilisi-ipv4
 pass: dnscry.pt-doh-tbilisi-ipv6
 pass: dnscry.pt-doh-thessaloniki-ipv4
 pass: dnscry.pt-doh-thessaloniki-ipv6
@@ -581,9 +579,7 @@ pass: dnscry.pt-saltlakecity-ipv4
 pass: dnscry.pt-saltlakecity-ipv6
 pass: dnscry.pt-sandefjord-ipv4
 pass: dnscry.pt-sandefjord-ipv6
-pass: dnscry.pt-sanjose-ipv4
 pass: dnscry.pt-sanjose-ipv6
-pass: dnscry.pt-santaclara-ipv4
 pass: dnscry.pt-santaclara-ipv6
 pass: dnscry.pt-saopaulo-ipv4
 pass: dnscry.pt-saopaulo-ipv6
@@ -611,7 +607,6 @@ pass: dnscry.pt-tallinn-ipv6
 pass: dnscry.pt-tampa-ipv4
 pass: dnscry.pt-tampa-ipv6
 pass: dnscry.pt-taos-ipv6
-pass: dnscry.pt-tbilisi-ipv4
 pass: dnscry.pt-tbilisi-ipv6
 pass: dnscry.pt-thessaloniki-ipv4
 pass: dnscry.pt-thessaloniki-ipv6
@@ -675,7 +670,6 @@ pass: dremaxx
 pass: dremaxx-family
 pass: dremaxx-family-ipv6
 pass: dremaxx-ipv6
-pass: ekinao-doh-ipv4
 pass: ekinao-doh-ipv6
 pass: fdn
 pass: fdn-ipv6
@@ -683,7 +677,7 @@ pass: google
 pass: google-ipv6
 pass: he
 pass: iadns
-pass: ibksturm (1 retry)
+pass: ibksturm
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: ksol.io-ns2-dnscrypt-ipv6
