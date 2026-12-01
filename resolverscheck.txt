@@ -153,7 +153,6 @@ pass: dns4eu-protective
 pass: dns4eu-protective-ipv6
 pass: dnsbunker
 pass: dnsbunker-ipv6
-pass: dnscry.pt-adelaide-ipv4
 pass: dnscry.pt-adelaide-ipv6
 pass: dnscry.pt-allendale-ipv4
 pass: dnscry.pt-allendale-ipv6
@@ -178,7 +177,6 @@ pass: dnscry.pt-bratislava-ipv4
 pass: dnscry.pt-bratislava-ipv6
 pass: dnscry.pt-bremen-ipv4
 pass: dnscry.pt-bremen-ipv6
-pass: dnscry.pt-brisbane-ipv4
 pass: dnscry.pt-brisbane-ipv6
 pass: dnscry.pt-bucharest-ipv4
 pass: dnscry.pt-bucharest-ipv6
@@ -204,7 +202,6 @@ pass: dnscry.pt-detroit-ipv4
 pass: dnscry.pt-detroit-ipv6
 pass: dnscry.pt-dhaka-ipv4
 pass: dnscry.pt-dhaka-ipv6
-pass: dnscry.pt-doh-adelaide-ipv4
 pass: dnscry.pt-doh-adelaide-ipv6
 pass: dnscry.pt-doh-allendale-ipv4
 pass: dnscry.pt-doh-allendale-ipv6
@@ -229,7 +226,6 @@ pass: dnscry.pt-doh-bratislava-ipv4
 pass: dnscry.pt-doh-bratislava-ipv6
 pass: dnscry.pt-doh-bremen-ipv4
 pass: dnscry.pt-doh-bremen-ipv6
-pass: dnscry.pt-doh-brisbane-ipv4
 pass: dnscry.pt-doh-brisbane-ipv6
 pass: dnscry.pt-doh-bucharest-ipv4
 pass: dnscry.pt-doh-bucharest-ipv6
@@ -267,6 +263,7 @@ pass: dnscry.pt-doh-ebenecity02-ipv4
 pass: dnscry.pt-doh-ebenecity02-ipv6
 pass: dnscry.pt-doh-eygelshoven-ipv4
 pass: dnscry.pt-doh-eygelshoven-ipv6
+pass: dnscry.pt-doh-flint-ipv4
 pass: dnscry.pt-doh-flint-ipv6
 pass: dnscry.pt-doh-frankfurt-ipv4
 pass: dnscry.pt-doh-frankfurt-ipv6
@@ -344,7 +341,6 @@ pass: dnscry.pt-doh-melbourne-ipv4
 pass: dnscry.pt-doh-melbourne-ipv6
 pass: dnscry.pt-doh-miami-ipv4
 pass: dnscry.pt-doh-miami-ipv6
-pass: dnscry.pt-doh-milan-ipv4
 pass: dnscry.pt-doh-milan-ipv6
 pass: dnscry.pt-doh-molln-ipv4
 pass: dnscry.pt-doh-molln-ipv6
@@ -370,7 +366,6 @@ pass: dnscry.pt-doh-ottoville-ipv4
 pass: dnscry.pt-doh-ottoville-ipv6
 pass: dnscry.pt-doh-paris-ipv4
 pass: dnscry.pt-doh-paris-ipv6
-pass: dnscry.pt-doh-perth-ipv4
 pass: dnscry.pt-doh-perth-ipv6
 pass: dnscry.pt-doh-phoenix-ipv4
 pass: dnscry.pt-doh-phoenix-ipv6
@@ -527,7 +522,6 @@ pass: dnscry.pt-melbourne-ipv4
 pass: dnscry.pt-melbourne-ipv6
 pass: dnscry.pt-miami-ipv4
 pass: dnscry.pt-miami-ipv6
-pass: dnscry.pt-milan-ipv4
 pass: dnscry.pt-milan-ipv6
 pass: dnscry.pt-molln-ipv4
 pass: dnscry.pt-molln-ipv6
@@ -553,7 +547,6 @@ pass: dnscry.pt-ottoville-ipv4
 pass: dnscry.pt-ottoville-ipv6
 pass: dnscry.pt-paris-ipv4
 pass: dnscry.pt-paris-ipv6
-pass: dnscry.pt-perth-ipv4
 pass: dnscry.pt-perth-ipv6
 pass: dnscry.pt-phoenix-ipv4
 pass: dnscry.pt-phoenix-ipv6
@@ -659,7 +652,6 @@ pass: dremaxx
 pass: dremaxx-family
 pass: dremaxx-family-ipv6
 pass: dremaxx-ipv6
-pass: ekinao-doh-ipv4
 pass: ekinao-doh-ipv6
 pass: fdn
 pass: fdn-ipv6
