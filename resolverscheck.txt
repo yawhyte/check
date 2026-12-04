@@ -262,7 +262,6 @@ pass: dnscry.pt-doh-fremont02-ipv4
 pass: dnscry.pt-doh-fremont02-ipv6
 pass: dnscry.pt-doh-grandrapids-ipv4
 pass: dnscry.pt-doh-grandrapids-ipv6
-pass: dnscry.pt-doh-hafnarfjordur-ipv4
 pass: dnscry.pt-doh-hafnarfjordur-ipv6
 pass: dnscry.pt-doh-halifax-ipv4
 pass: dnscry.pt-doh-halifax-ipv6
@@ -432,7 +431,6 @@ pass: dnscry.pt-fremont02-ipv4
 pass: dnscry.pt-fremont02-ipv6
 pass: dnscry.pt-grandrapids-ipv4
 pass: dnscry.pt-grandrapids-ipv6
-pass: dnscry.pt-hafnarfjordur-ipv4
 pass: dnscry.pt-hafnarfjordur-ipv6
 pass: dnscry.pt-halifax-ipv4
 pass: dnscry.pt-halifax-ipv6
@@ -679,11 +677,9 @@ pass: quad9-dnscrypt-ip6-filter-pri
 pass: quad9-dnscrypt-ip6-nofilter-ecs-pri
 pass: quad9-dnscrypt-ip6-nofilter-pri
 pass: quad9-doh-ip4-port443-filter-ecs-pri
-pass: quad9-doh-ip4-port443-filter-ecs-pri (1 retry)
 pass: quad9-doh-ip4-port443-filter-pri
 pass: quad9-doh-ip4-port443-nofilter-ecs-pri
 pass: quad9-doh-ip4-port443-nofilter-pri
-pass: quad9-doh-ip4-port443-nofilter-pri (1 retry)
 pass: quad9-doh-ip6-port443-filter-ecs-pri
 pass: quad9-doh-ip6-port443-filter-pri
 pass: quad9-doh-ip6-port443-nofilter-ecs-pri
