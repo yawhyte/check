@@ -459,7 +459,7 @@ pass: dnscry.pt-jacksonville-ipv4
 pass: dnscry.pt-jacksonville-ipv6
 pass: dnscry.pt-jakarta-ipv4
 pass: dnscry.pt-jakarta-ipv6
-pass: dnscry.pt-johannesburg-ipv4
+pass: dnscry.pt-johannesburg-ipv4 (1 retry)
 pass: dnscry.pt-johannesburg-ipv6
 pass: dnscry.pt-johannesburg02-ipv4
 pass: dnscry.pt-johannesburg02-ipv6
