@@ -57,6 +57,12 @@ pass: cloudflare-security
 pass: cloudflare-security-ipv6
 pass: comodo-02
 pass: comss.one
+pass: controld-block-malware
+pass: controld-block-malware-ad
+pass: controld-block-malware-ad-social
+pass: controld-family-friendly
+pass: controld-uncensored
+pass: controld-unfiltered
 pass: cs-austria
 pass: cs-austria6
 pass: cs-barcelona
@@ -586,6 +592,7 @@ pass: dnsforge.de-nofilter-ipv6
 pass: dnshome-de
 pass: dnslow.me
 pass: dnspod
+pass: dnspod (2 retries)
 pass: doh-cleanbrowsing-adult
 pass: doh-cleanbrowsing-family
 pass: doh-cleanbrowsing-security
@@ -630,17 +637,11 @@ pass: libredns
 pass: libredns-noads
 pass: moklav-dns
 pass: moklav-dns-ipv6
-pass: mullvad-adblock-doh
 pass: mullvad-adblock-doh-ipv6
-pass: mullvad-all-doh
 pass: mullvad-all-doh-ipv6
-pass: mullvad-base-doh
 pass: mullvad-base-doh-ipv6
-pass: mullvad-doh
 pass: mullvad-doh-ipv6
-pass: mullvad-extend-doh
 pass: mullvad-extend-doh-ipv6
-pass: mullvad-family-doh
 pass: mullvad-family-doh-ipv6
 pass: nextdns
 pass: nextdns-ipv6
