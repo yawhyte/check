@@ -624,7 +624,6 @@ pass: hostuxdns-ipv6
 pass: hostuxdns-strict
 pass: hostuxdns-strict-ipv6
 pass: iadns
-pass: ibksturm (3 retries)
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: ksol.io-ns2-dnscrypt-ipv6
@@ -636,11 +635,17 @@ pass: libredns
 pass: libredns-noads
 pass: moklav-dns
 pass: moklav-dns-ipv6
+pass: mullvad-adblock-doh
 pass: mullvad-adblock-doh-ipv6
+pass: mullvad-all-doh
 pass: mullvad-all-doh-ipv6
+pass: mullvad-base-doh
 pass: mullvad-base-doh-ipv6
+pass: mullvad-doh
 pass: mullvad-doh-ipv6
+pass: mullvad-extend-doh
 pass: mullvad-extend-doh-ipv6
+pass: mullvad-family-doh
 pass: mullvad-family-doh-ipv6
 pass: nextdns
 pass: nextdns-ipv6
