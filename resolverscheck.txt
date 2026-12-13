@@ -250,7 +250,7 @@ pass: dnscry.pt-doh-dusseldorf02-ipv4
 pass: dnscry.pt-doh-dusseldorf02-ipv6
 pass: dnscry.pt-doh-dusseldorf03-ipv4
 pass: dnscry.pt-doh-dusseldorf03-ipv6
-pass: dnscry.pt-doh-ebenecity02-ipv4
+pass: dnscry.pt-doh-ebenecity02-ipv4 (1 retry)
 pass: dnscry.pt-doh-ebenecity02-ipv6
 pass: dnscry.pt-doh-eygelshoven-ipv4
 pass: dnscry.pt-doh-eygelshoven-ipv6
@@ -711,3 +711,6 @@ pass: yandex
 pass: yandex-ipv6
 pass: yandex-safe
 pass: yandex-safe-ipv6
+pass: yunzheng
+pass: yunzheng-dns64
+pass: yunzheng-filtered
