@@ -250,7 +250,7 @@ pass: dnscry.pt-doh-dusseldorf02-ipv4
 pass: dnscry.pt-doh-dusseldorf02-ipv6
 pass: dnscry.pt-doh-dusseldorf03-ipv4
 pass: dnscry.pt-doh-dusseldorf03-ipv6
-pass: dnscry.pt-doh-ebenecity02-ipv4 (1 retry)
+pass: dnscry.pt-doh-ebenecity02-ipv4
 pass: dnscry.pt-doh-ebenecity02-ipv6
 pass: dnscry.pt-doh-eygelshoven-ipv4
 pass: dnscry.pt-doh-eygelshoven-ipv6
@@ -303,7 +303,6 @@ pass: dnscry.pt-doh-kansascity-ipv4
 pass: dnscry.pt-doh-kansascity-ipv6
 pass: dnscry.pt-doh-kyiv02-ipv4
 pass: dnscry.pt-doh-kyiv02-ipv6
-pass: dnscry.pt-doh-lasvegas-ipv4
 pass: dnscry.pt-doh-lasvegas-ipv6
 pass: dnscry.pt-doh-libertylake-ipv4
 pass: dnscry.pt-doh-libertylake-ipv6
@@ -468,7 +467,6 @@ pass: dnscry.pt-johor-ipv6
 pass: dnscry.pt-kansascity-ipv4
 pass: dnscry.pt-kansascity-ipv6
 pass: dnscry.pt-kyiv02-ipv4
-pass: dnscry.pt-lasvegas-ipv4
 pass: dnscry.pt-lasvegas-ipv6
 pass: dnscry.pt-libertylake-ipv4
 pass: dnscry.pt-libertylake-ipv6
@@ -624,7 +622,6 @@ pass: hostuxdns-ipv6
 pass: hostuxdns-strict
 pass: hostuxdns-strict-ipv6
 pass: iadns
-pass: ibksturm
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: ksol.io-ns2-dnscrypt-ipv6
@@ -636,17 +633,11 @@ pass: libredns
 pass: libredns-noads
 pass: moklav-dns
 pass: moklav-dns-ipv6
-pass: mullvad-adblock-doh
 pass: mullvad-adblock-doh-ipv6
-pass: mullvad-all-doh
 pass: mullvad-all-doh-ipv6
-pass: mullvad-base-doh
 pass: mullvad-base-doh-ipv6
-pass: mullvad-doh
 pass: mullvad-doh-ipv6
-pass: mullvad-extend-doh
 pass: mullvad-extend-doh-ipv6
-pass: mullvad-family-doh
 pass: mullvad-family-doh-ipv6
 pass: nextdns
 pass: nextdns-ipv6
