@@ -620,7 +620,7 @@ pass: hostuxdns-ipv6
 pass: hostuxdns-strict
 pass: hostuxdns-strict-ipv6
 pass: iadns
-pass: ibksturm
+pass: ibksturm (1 retry)
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: ksol.io-ns2-dnscrypt-ipv6
@@ -630,6 +630,7 @@ pass: ledns-fr
 pass: ledns-pl
 pass: libredns
 pass: libredns-noads
+pass: moklav-dns
 pass: moklav-dns-ipv6
 pass: nextdns
 pass: nextdns-ipv6
