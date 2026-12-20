@@ -57,12 +57,6 @@ pass: cloudflare-security
 pass: cloudflare-security-ipv6
 pass: comodo-02
 pass: comss.one
-pass: controld-block-malware
-pass: controld-block-malware-ad
-pass: controld-block-malware-ad-social
-pass: controld-family-friendly
-pass: controld-uncensored
-pass: controld-unfiltered
 pass: cs-austria
 pass: cs-austria6
 pass: cs-barcelona
@@ -296,7 +290,6 @@ pass: dnscry.pt-doh-johor-ipv4
 pass: dnscry.pt-doh-johor-ipv6
 pass: dnscry.pt-doh-kansascity-ipv4
 pass: dnscry.pt-doh-kansascity-ipv6
-pass: dnscry.pt-doh-kyiv02-ipv4
 pass: dnscry.pt-doh-kyiv02-ipv6
 pass: dnscry.pt-doh-lasvegas-ipv4
 pass: dnscry.pt-doh-lasvegas-ipv6
@@ -461,7 +454,6 @@ pass: dnscry.pt-johor-ipv4
 pass: dnscry.pt-johor-ipv6
 pass: dnscry.pt-kansascity-ipv4
 pass: dnscry.pt-kansascity-ipv6
-pass: dnscry.pt-kyiv02-ipv4
 pass: dnscry.pt-lasvegas-ipv4
 pass: dnscry.pt-lasvegas-ipv6
 pass: dnscry.pt-libertylake-ipv4
@@ -643,11 +635,7 @@ pass: olilo-doh
 pass: olilo-doh-ipv6
 pass: pidoh-mapledns
 pass: pidoh-mapledns-ipv6
-pass: plan9dns-fl
 pass: plan9dns-fl-ipv6
-pass: plan9dns-mx
-pass: plan9dns-mx-doh
-pass: plan9dns-nj
 pass: plan9dns-nj.ipv6
 pass: qihoo360-doh
 pass: quad9-dnscrypt-ip4-filter-ecs-pri
