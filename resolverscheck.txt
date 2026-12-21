@@ -57,6 +57,12 @@ pass: cloudflare-security
 pass: cloudflare-security-ipv6
 pass: comodo-02
 pass: comss.one
+pass: controld-block-malware
+pass: controld-block-malware-ad
+pass: controld-block-malware-ad-social
+pass: controld-family-friendly
+pass: controld-uncensored
+pass: controld-unfiltered
 pass: cs-austria
 pass: cs-austria6
 pass: cs-barcelona
@@ -585,7 +591,6 @@ pass: doh-cleanbrowsing-family
 pass: doh-cleanbrowsing-security
 pass: doh-crypto-sx
 pass: doh-crypto-sx-ipv6
-pass: doh.appliedprivacy.net
 pass: doh.ffmuc.net
 pass: doh.ffmuc.net-v6
 pass: doh.ibksturm
@@ -635,7 +640,11 @@ pass: olilo-doh
 pass: olilo-doh-ipv6
 pass: pidoh-mapledns
 pass: pidoh-mapledns-ipv6
+pass: plan9dns-fl
 pass: plan9dns-fl-ipv6
+pass: plan9dns-mx
+pass: plan9dns-mx-doh
+pass: plan9dns-nj
 pass: plan9dns-nj.ipv6
 pass: qihoo360-doh
 pass: quad9-dnscrypt-ip4-filter-ecs-pri
