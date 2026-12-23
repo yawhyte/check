@@ -21,7 +21,6 @@ pass: alidns-doh
 pass: alidns-doh-ipv6
 pass: artikel10-doh-ipv4
 pass: artikel10-doh-ipv6
-pass: beatquantum
 pass: beatquantum-ipv6
 pass: blahdns-de-doh
 pass: bortzmeyer
@@ -641,11 +640,7 @@ pass: olilo-doh
 pass: olilo-doh-ipv6
 pass: pidoh-mapledns
 pass: pidoh-mapledns-ipv6
-pass: plan9dns-fl
 pass: plan9dns-fl-ipv6
-pass: plan9dns-mx
-pass: plan9dns-mx-doh
-pass: plan9dns-nj
 pass: plan9dns-nj.ipv6
 pass: qihoo360-doh
 pass: quad9-dnscrypt-ip4-filter-ecs-pri
