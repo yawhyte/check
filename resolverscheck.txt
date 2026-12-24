@@ -21,6 +21,7 @@ pass: alidns-doh
 pass: alidns-doh-ipv6
 pass: artikel10-doh-ipv4
 pass: artikel10-doh-ipv6
+pass: beatquantum
 pass: beatquantum-ipv6
 pass: blahdns-de-doh
 pass: bortzmeyer
@@ -370,7 +371,6 @@ pass: dnscry.pt-doh-sofia-ipv4
 pass: dnscry.pt-doh-sofia-ipv6
 pass: dnscry.pt-doh-stockholm-ipv4
 pass: dnscry.pt-doh-stockholm-ipv6
-pass: dnscry.pt-doh-stockholm02-ipv4
 pass: dnscry.pt-doh-stockholm02-ipv6
 pass: dnscry.pt-doh-sydney02-ipv4
 pass: dnscry.pt-doh-sydney02-ipv6
@@ -533,7 +533,6 @@ pass: dnscry.pt-sofia-ipv4
 pass: dnscry.pt-sofia-ipv6
 pass: dnscry.pt-stockholm-ipv4
 pass: dnscry.pt-stockholm-ipv6
-pass: dnscry.pt-stockholm02-ipv4
 pass: dnscry.pt-stockholm02-ipv6
 pass: dnscry.pt-sydney02-ipv4
 pass: dnscry.pt-sydney02-ipv6
@@ -582,7 +581,6 @@ pass: dnsforge.de
 pass: dnsforge.de-ipv6
 pass: dnsforge.de-nofilter
 pass: dnsforge.de-nofilter-ipv6
-pass: dnshome-de
 pass: dnslow.me
 pass: dnspod
 pass: doh-cleanbrowsing-adult
@@ -617,7 +615,7 @@ pass: hostuxdns-ipv6
 pass: hostuxdns-strict
 pass: hostuxdns-strict-ipv6
 pass: iadns
-pass: ibksturm (3 retries)
+pass: ibksturm
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: ksol.io-ns2-dnscrypt-ipv6
@@ -640,7 +638,11 @@ pass: olilo-doh
 pass: olilo-doh-ipv6
 pass: pidoh-mapledns
 pass: pidoh-mapledns-ipv6
+pass: plan9dns-fl
 pass: plan9dns-fl-ipv6
+pass: plan9dns-mx
+pass: plan9dns-mx-doh
+pass: plan9dns-nj
 pass: plan9dns-nj.ipv6
 pass: qihoo360-doh
 pass: quad9-dnscrypt-ip4-filter-ecs-pri
@@ -682,6 +684,7 @@ pass: uncensoreddns-ipv4
 pass: uncensoreddns-ipv6
 pass: wikimedia
 pass: yandex
+pass: yandex (1 retry)
 pass: yandex-ipv6
 pass: yandex-safe
 pass: yandex-safe-ipv6
