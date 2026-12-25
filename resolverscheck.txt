@@ -365,7 +365,6 @@ pass: dnscry.pt-doh-seoul02-ipv4
 pass: dnscry.pt-doh-seoul02-ipv6
 pass: dnscry.pt-doh-singapore-ipv4
 pass: dnscry.pt-doh-singapore-ipv6
-pass: dnscry.pt-doh-singapore02-ipv4
 pass: dnscry.pt-doh-singapore02-ipv6
 pass: dnscry.pt-doh-sofia-ipv4
 pass: dnscry.pt-doh-sofia-ipv6
@@ -527,7 +526,6 @@ pass: dnscry.pt-seoul02-ipv4
 pass: dnscry.pt-seoul02-ipv6
 pass: dnscry.pt-singapore-ipv4
 pass: dnscry.pt-singapore-ipv6
-pass: dnscry.pt-singapore02-ipv4
 pass: dnscry.pt-singapore02-ipv6
 pass: dnscry.pt-sofia-ipv4
 pass: dnscry.pt-sofia-ipv6
@@ -581,6 +579,7 @@ pass: dnsforge.de
 pass: dnsforge.de-ipv6
 pass: dnsforge.de-nofilter
 pass: dnsforge.de-nofilter-ipv6
+pass: dnshome-de
 pass: dnslow.me
 pass: dnspod
 pass: doh-cleanbrowsing-adult
@@ -615,7 +614,7 @@ pass: hostuxdns-ipv6
 pass: hostuxdns-strict
 pass: hostuxdns-strict-ipv6
 pass: iadns
-pass: ibksturm
+pass: ibksturm (2 retries)
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: ksol.io-ns2-dnscrypt-ipv6
@@ -684,7 +683,6 @@ pass: uncensoreddns-ipv4
 pass: uncensoreddns-ipv6
 pass: wikimedia
 pass: yandex
-pass: yandex (1 retry)
 pass: yandex-ipv6
 pass: yandex-safe
 pass: yandex-safe-ipv6
