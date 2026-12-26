@@ -248,7 +248,7 @@ pass: dnscry.pt-doh-dusseldorf02-ipv4
 pass: dnscry.pt-doh-dusseldorf02-ipv6
 pass: dnscry.pt-doh-dusseldorf03-ipv4
 pass: dnscry.pt-doh-dusseldorf03-ipv6
-pass: dnscry.pt-doh-ebenecity02-ipv4
+pass: dnscry.pt-doh-ebenecity02-ipv4 (1 retry)
 pass: dnscry.pt-doh-ebenecity02-ipv6
 pass: dnscry.pt-doh-eygelshoven-ipv4
 pass: dnscry.pt-doh-eygelshoven-ipv6
@@ -365,6 +365,7 @@ pass: dnscry.pt-doh-seoul02-ipv4
 pass: dnscry.pt-doh-seoul02-ipv6
 pass: dnscry.pt-doh-singapore-ipv4
 pass: dnscry.pt-doh-singapore-ipv6
+pass: dnscry.pt-doh-singapore02-ipv4
 pass: dnscry.pt-doh-singapore02-ipv6
 pass: dnscry.pt-doh-sofia-ipv4
 pass: dnscry.pt-doh-sofia-ipv6
@@ -526,6 +527,7 @@ pass: dnscry.pt-seoul02-ipv4
 pass: dnscry.pt-seoul02-ipv6
 pass: dnscry.pt-singapore-ipv4
 pass: dnscry.pt-singapore-ipv6
+pass: dnscry.pt-singapore02-ipv4
 pass: dnscry.pt-singapore02-ipv6
 pass: dnscry.pt-sofia-ipv4
 pass: dnscry.pt-sofia-ipv6
@@ -614,7 +616,7 @@ pass: hostuxdns-ipv6
 pass: hostuxdns-strict
 pass: hostuxdns-strict-ipv6
 pass: iadns
-pass: ibksturm (2 retries)
+pass: ibksturm (1 retry)
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: ksol.io-ns2-dnscrypt-ipv6
