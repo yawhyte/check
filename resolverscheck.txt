@@ -184,7 +184,6 @@ pass: dnscry.pt-chicago-ipv4
 pass: dnscry.pt-chicago-ipv6
 pass: dnscry.pt-chisinau-ipv4
 pass: dnscry.pt-chisinau-ipv6
-pass: dnscry.pt-copenhagen-ipv4
 pass: dnscry.pt-copenhagen-ipv6
 pass: dnscry.pt-coventry-ipv4
 pass: dnscry.pt-coventry-ipv6
@@ -248,7 +247,7 @@ pass: dnscry.pt-doh-dusseldorf02-ipv4
 pass: dnscry.pt-doh-dusseldorf02-ipv6
 pass: dnscry.pt-doh-dusseldorf03-ipv4
 pass: dnscry.pt-doh-dusseldorf03-ipv6
-pass: dnscry.pt-doh-ebenecity02-ipv4 (1 retry)
+pass: dnscry.pt-doh-ebenecity02-ipv4
 pass: dnscry.pt-doh-ebenecity02-ipv6
 pass: dnscry.pt-doh-eygelshoven-ipv4
 pass: dnscry.pt-doh-eygelshoven-ipv6
@@ -465,7 +464,6 @@ pass: dnscry.pt-libertylake-ipv4
 pass: dnscry.pt-libertylake-ipv6
 pass: dnscry.pt-lisbon-ipv4
 pass: dnscry.pt-lisbon-ipv6
-pass: dnscry.pt-lisbon02-ipv4
 pass: dnscry.pt-lisbon02-ipv6
 pass: dnscry.pt-london-ipv4
 pass: dnscry.pt-london-ipv6
@@ -616,7 +614,7 @@ pass: hostuxdns-ipv6
 pass: hostuxdns-strict
 pass: hostuxdns-strict-ipv6
 pass: iadns
-pass: ibksturm (1 retry)
+pass: ibksturm
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: ksol.io-ns2-dnscrypt-ipv6
