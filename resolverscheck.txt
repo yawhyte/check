@@ -560,7 +560,6 @@ pass: dnscry.pt-vancouver-ipv4
 pass: dnscry.pt-vancouver-ipv6
 pass: dnscry.pt-vienna-ipv4
 pass: dnscry.pt-vienna-ipv6
-pass: dnscry.pt-vientiane-ipv4
 pass: dnscry.pt-vientiane-ipv6
 pass: dnscry.pt-vilnius-ipv4
 pass: dnscry.pt-vilnius-ipv6
@@ -587,7 +586,7 @@ pass: doh-cleanbrowsing-family
 pass: doh-cleanbrowsing-security
 pass: doh-crypto-sx
 pass: doh-crypto-sx-ipv6
-pass: doh.appliedprivacy.net
+pass: doh.appliedprivacy.net (3 retries)
 pass: doh.ffmuc.net
 pass: doh.ffmuc.net-v6
 pass: doh.ibksturm
@@ -614,13 +613,13 @@ pass: hostuxdns-ipv6
 pass: hostuxdns-strict
 pass: hostuxdns-strict-ipv6
 pass: iadns
+pass: ibksturm (1 retry)
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: ksol.io-ns2-dnscrypt-ipv6
 pass: la-contre-voie
 pass: ledns-de
 pass: ledns-fr
-pass: ledns-pl
 pass: libredns
 pass: libredns-noads
 pass: moklav-dns
