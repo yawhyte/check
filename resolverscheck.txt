@@ -620,6 +620,7 @@ pass: ksol.io-ns2-dnscrypt-ipv6
 pass: la-contre-voie
 pass: ledns-de
 pass: ledns-fr
+pass: ledns-pl
 pass: libredns
 pass: libredns-noads
 pass: moklav-dns
@@ -644,7 +645,6 @@ pass: plan9dns-nj.ipv6
 pass: qihoo360-doh
 pass: quad9-dnscrypt-ip4-filter-ecs-pri
 pass: quad9-dnscrypt-ip4-filter-pri
-pass: quad9-dnscrypt-ip4-filter-pri (1 retry)
 pass: quad9-dnscrypt-ip4-nofilter-ecs-pri
 pass: quad9-dnscrypt-ip4-nofilter-pri
 pass: quad9-dnscrypt-ip6-filter-ecs-pri
