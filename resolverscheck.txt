@@ -277,7 +277,6 @@ pass: dnscry.pt-doh-houston-ipv4
 pass: dnscry.pt-doh-houston-ipv6
 pass: dnscry.pt-doh-hudiksvall-ipv4
 pass: dnscry.pt-doh-hudiksvall-ipv6
-pass: dnscry.pt-doh-ikeja-ipv4
 pass: dnscry.pt-doh-ikeja-ipv6
 pass: dnscry.pt-doh-indianapolis-ipv4
 pass: dnscry.pt-doh-indianapolis-ipv6
@@ -373,7 +372,6 @@ pass: dnscry.pt-doh-stockholm-ipv6
 pass: dnscry.pt-doh-stockholm02-ipv6
 pass: dnscry.pt-doh-sydney02-ipv4
 pass: dnscry.pt-doh-sydney02-ipv6
-pass: dnscry.pt-doh-taipeh-ipv4
 pass: dnscry.pt-doh-taipeh-ipv6
 pass: dnscry.pt-doh-tallinn-ipv4
 pass: dnscry.pt-doh-tallinn-ipv6
@@ -442,7 +440,6 @@ pass: dnscry.pt-houston-ipv4
 pass: dnscry.pt-houston-ipv6
 pass: dnscry.pt-hudiksvall-ipv4
 pass: dnscry.pt-hudiksvall-ipv6
-pass: dnscry.pt-ikeja-ipv4
 pass: dnscry.pt-ikeja-ipv6
 pass: dnscry.pt-indianapolis-ipv4
 pass: dnscry.pt-indianapolis-ipv6
@@ -534,7 +531,6 @@ pass: dnscry.pt-stockholm-ipv6
 pass: dnscry.pt-stockholm02-ipv6
 pass: dnscry.pt-sydney02-ipv4
 pass: dnscry.pt-sydney02-ipv6
-pass: dnscry.pt-taipeh-ipv4
 pass: dnscry.pt-taipeh-ipv6
 pass: dnscry.pt-tallinn-ipv4
 pass: dnscry.pt-tallinn-ipv6
